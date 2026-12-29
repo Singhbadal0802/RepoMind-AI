@@ -50,7 +50,7 @@ describe("answerQuestion", () => {
 
     expect(answer).toBe("The repository answer.");
     expect(generateContent).toHaveBeenCalledWith(expect.objectContaining({
-      model: "gemini-3.5-flash-lite",
+      model: "gemini-test",
       contents: [
         { role: "user", parts: [{ text: "What is in this repository?" }] },
         { role: "model", parts: [{ text: "It contains application code." }] },
@@ -91,7 +91,7 @@ describe("answerQuestion", () => {
 
     expect(diagram).toBe("flowchart LR\n  User --> App");
     expect(generateContent).toHaveBeenCalledWith(expect.objectContaining({
-      model: "gemini-3.5-flash-lite",
+      model: "gemini-test",
       contents: [{
         role: "user",
         parts: [expect.objectContaining({
